@@ -1,0 +1,20 @@
+Automatización con n8n y Telegram
+
+Evento que activa el flujo:
+Se registra un nuevo reporte en el sistema.
+
+Acción:
+n8n envía automáticamente un mensaje al grupo o canal de Telegram.
+
+Mensaje:
+"Nuevo reporte recibido. Revisar el sistema para iniciar el seguimiento."
+
+Información que no debe enviarse por seguridad:
+- Nombres completos.
+- Documentos de identidad.
+- Direcciones.
+- Teléfonos.
+- Contraseñas.
+- Tokens de Telegram.
+- Claves de API.
+- Cualquier dato personal o sensible.
